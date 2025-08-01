@@ -1,0 +1,40 @@
+// src/scss/custom.scss
+
+// 1. Importa tus variables personalizadas (¡DEBE IR PRIMERO!)
+@import "./_custom-variables.scss";
+
+// 2. Importa el resto de los archivos SCSS de Bootstrap
+@import "~bootstrap/scss/bootstrap";
+
+// 3. Añade aquí cualquier CSS personalizado adicional que necesites
+//    Esto se aplicará DESPUÉS de Bootstrap, permitiendo sobrescribir selectivamente
+
+// Tu sombra de texto personalizada para Carousel.Caption (si aún la necesitas)
+.text-shadow-dark {
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+// Estilos personalizados para los dropdowns, ajusta colores si quieres
+.custom-dropdown-hover .dropdown-toggle {
+    transition: background-color 0.3s ease, transform 0.1s ease;
+}
+
+.custom-dropdown-hover .dropdown-toggle:hover {
+    // Usar una función de Sass para ajustar el color fácilmente
+    background-color: lighten($accent-brand-color, 5%) !important;
+    transform: translateY(-1px);
+}
+
+.dropdown-item-custom-hover:hover {
+    // Usar la variable light de Bootstrap que ya estará personalizada
+    background-color: var(--bs-light) !important;
+    color: var(--bs-primary) !important;
+}
+
+.dropdown-item-custom-hover .bi {
+    transition: transform 0.2s ease-in-out;
+}
+
+.dropdown-item-custom-hover:hover .bi {
+    transform: translateX(3px);
+}

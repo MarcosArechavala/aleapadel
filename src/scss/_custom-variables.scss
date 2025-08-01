@@ -1,0 +1,37 @@
+// src/scss/_custom-variables.scss
+
+// Importa las funciones y variables predeterminadas de Bootstrap primero
+// La ruta "~bootstrap" indica buscar en node_modules
+@import "~bootstrap/scss/functions";
+@import "~bootstrap/scss/variables";
+
+// -- AQUI ES DONDE DEFINES TU PALETA DE COLORES PERSONALIZADA (MODIFICA ESTOS VALORES) --
+$primary-brand-color: #A63352; // Azul verdoso oscuro (tu color principal)
+$secondary-brand-color: #BFBA6F; // Aguamarina claro (tu color secundario/acento)
+$accent-brand-color: #a33855; // Rojo coral (tu color para acciones de "éxito" o resaltados)
+
+// --- Mapea tus colores a las variables de Bootstrap ---
+// Esto hará que clases como .text-primary, .btn-primary, .bg-primary usen tu $primary-brand-color
+$theme-colors: (
+  "primary": $primary-brand-color,
+  "secondary": $secondary-brand-color,
+  "success": $accent-brand-color, // Bootstrap's 'success' now uses your accent color
+  "info": #0DCAF0, // Puedes mantener estos o cambiarlos también
+  "warning": #A63352,
+  "danger": #A63352,
+  "light": #a5405bcc, // Tu color de fondo claro
+  "dark":#191919  // Tu color de fondo oscuro para navbar/footer
+);
+
+// Puedes ajustar otras variables generales de Bootstrap si quieres un control más fino
+// Ejemplo: Cambiar el color de los enlaces, las sombras, etc.
+
+// Ajustar color de texto para Navbar (si es oscura)
+$navbar-dark-color:             rgba(255, 255, 255, .85);
+$navbar-dark-hover-color:       #a33855;
+$navbar-dark-active-color:      #a33855;
+$navbar-dark-toggler-border-color: rgba(255, 255, 255, .1);
+
+// Sombras
+$box-shadow: 0 .5rem 1rem rgba(0,0,0,.15);
+$box-shadow-lg: 0 1rem 3rem rgba(0,0,0,.175);
